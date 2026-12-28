@@ -28,6 +28,27 @@ Edit: Room feature is currently disabled. (Need to add users array per room)
 
 ---
 
+## Building on Linux
+
+With [Bun](https://bun.sh/) and `gzip` installed, run this from the repo root:
+
+```sh
+./build.sh
+```
+
+This compiles the TypeScript client, copies the static files and creates gzipped copies in `client/build/`. Run it again after changing the client.
+
+To start the server:
+
+```sh
+cd server
+bun index.ts
+```
+
+Open http://localhost:3000/ to play.
+
+---
+
 ## Instructions
 
 You will need both Windows and Linux. (Sorry.)

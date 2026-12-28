@@ -131,6 +131,7 @@ async function get_file_gzip(filePath) {
 
 const server = Bun.serve({
   port: PORT,
+  hostname: Bun.env.BOXFIGHT_HOST,
   async fetch(req, server) {
     console.log('\n\nFETCH');
     // console.log(server.requestIP(req));
